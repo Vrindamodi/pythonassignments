@@ -1,0 +1,9 @@
+count = 1
+while count <= 10:
+    p = float(input("\nEnter principal: "))
+    r = float(input("Enter rate: "))
+    n = float(input("Enter years: "))
+    q = float(input("Enter compounding: "))
+    a = p * (1 + r / (100 * q)) ** (n * q)
+    print("Amount =", a)
+    count += 1
